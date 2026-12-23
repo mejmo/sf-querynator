@@ -17,10 +17,10 @@
     "dist:linux": "npm run build && docker run --rm -v \"%cd%:/project\" -v /project/node_modules -v qn-electron-cache:/root/.cache -w /project electronuserland/builder:latest bash -c \"npm ci --ignore-scripts --no-audit --no-fund && npx electron-builder --linux --x64\""
   },
   "devDependencies": {
-    "@jetstreamapp/soql-parser-js": "^8.1.5",
-    "@tanstack/react-virtual": "^3.14.29",
-    "@types/node": "^24.19.4",
-    "@types/react": "^19.3.3",
+    "@jetstreamapp/soql-parser-js": "^8.1.6",
+    "@tanstack/react-virtual": "^3.15.4",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.2.0",
     "electron": "^44.5.1",
@@ -29,7 +29,7 @@
     "monaco-editor": "^0.58.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "vite": "^7.3.6",
     "vitest": "^5.1.2",
     "zustand": "^5.1.0"
